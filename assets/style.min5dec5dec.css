@@ -122,7 +122,7 @@ h6 {
   content: "About";
 }
 .menu__item:nth-child(2) .menu__link::before {
-  content: "How to buy";
+  content: "Why Sekolah";
 }
 .menu__item:nth-child(3) .menu__link::before {
   content: "Tokenomics";
